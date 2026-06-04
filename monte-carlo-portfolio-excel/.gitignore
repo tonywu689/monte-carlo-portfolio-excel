@@ -1,0 +1,13 @@
+# Excel temp / lock files
+~$*.xlsx
+*.tmp
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Python (only if you add the reference scripts later)
+__pycache__/
+*.pyc
+.venv/
+venv/
